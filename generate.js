@@ -175,12 +175,13 @@ function picture(dark, light, alt) {
 
 function badgeSvg(label, mark, width, theme) {
   const dark = theme === 'dark';
-  const bg = dark ? '#111d2e' : '#ffffff';
-  const edge = dark ? '#34445c' : '#d0d7de';
-  const fg = dark ? '#e6edf3' : '#1f2328';
-  const accent = dark ? '#ff9f1c' : '#b86708';
+  const bg = dark ? '#211e1b' : '#fffaf2';
+  const edge = dark ? '#443b34' : '#ded1c1';
+  const fg = dark ? '#f6efe6' : '#2c2622';
+  const accent = dark ? '#d99a91' : '#a96660';
+  const iconFg = dark ? '#211e1b' : '#fffaf2';
   const xml = htmlEscape(label);
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="28" viewBox="0 0 ${width} 28" role="img" aria-label="${xml}"><rect x=".5" y=".5" width="${width - 1}" height="27" rx="6" fill="${bg}" stroke="${edge}"/><path d="M7 1h22v26H7a6.5 6.5 0 0 1-6.5-6.5v-13A6.5 6.5 0 0 1 7 1Z" fill="${accent}"/><text x="18" y="19" text-anchor="middle" fill="#111d2e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="800">${mark}</text><text x="38" y="18" fill="${fg}" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing=".8">${xml}</text></svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="28" viewBox="0 0 ${width} 28" role="img" aria-label="${xml}"><rect x=".5" y=".5" width="${width - 1}" height="27" rx="6" fill="${bg}" stroke="${edge}"/><path d="M7 1h22v26H7a6.5 6.5 0 0 1-6.5-6.5v-13A6.5 6.5 0 0 1 7 1Z" fill="${accent}"/><text x="18" y="19" text-anchor="middle" fill="${iconFg}" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="800">${mark}</text><text x="38" y="18" fill="${fg}" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" letter-spacing=".8">${xml}</text></svg>\n`;
 }
 
 function badgeLink(label, href, file) {
@@ -229,7 +230,7 @@ function renderReadme(profile, featured, numbers) {
     '',
     `<p align="center"><b>Final-year Computer Engineering student at BVM, Nadiad, Gujarat, India.</b></p>`,
     '<p align="center">',
-    badgeLink('Portfolio', 'https://github.com/Krunalparmar252/portfolio', 'portfolio-badge'),
+    badgeLink('Portfolio', 'https://krunalparmar252.github.io/portfolio/', 'portfolio-badge'),
     '&nbsp;',
     badgeLink('LinkedIn', 'https://linkedin.com/in/krunal-parmar-7287682b5', 'linkedin-badge'),
     '&nbsp;',

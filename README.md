@@ -7,7 +7,7 @@
 
 <p align="center"><b>Final-year Computer Engineering student at BVM, Nadiad, Gujarat, India.</b></p>
 <p align="center">
-<a href="https://github.com/Krunalparmar252/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-badge-dark.svg"><img alt="Portfolio" height="28" src="./assets/portfolio-badge-light.svg"></picture></a>
+<a href="https://krunalparmar252.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-badge-dark.svg"><img alt="Portfolio" height="28" src="./assets/portfolio-badge-light.svg"></picture></a>
 &nbsp;
 <a href="https://linkedin.com/in/krunal-parmar-7287682b5"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-badge-dark.svg"><img alt="LinkedIn" height="28" src="./assets/linkedin-badge-light.svg"></picture></a>
 &nbsp;
