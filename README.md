@@ -23,7 +23,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 82 contributions on 14 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 3 days, 1 star, 0 followers, 2 years on GitHub. Languages by bytes: Python 48%, TypeScript 23%, JavaScript 23%, CSS 5%, HTML 1%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 83 contributions on 15 active days, with the biggest hyperfocus episode lasting 2 days. Longest streak 3 days, 1 star, 0 followers, 2 years on GitHub. Languages by bytes: Python 46%, JavaScript 24%, TypeScript 23%, CSS 4%, HTML 1%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
